@@ -1,0 +1,6 @@
+[
+  {"name": "web-1", "ip": "10.0.1.5", "disk": 45, "running": true},
+  {"name": "web-2", "ip": "10.0.1.6", "disk": 83, "running": true},
+  {"name": "db-1", "ip": "10.0.2.10", "disk": 92, "running": true},
+  {"name": "app-1", "ip": "10.0.3.7", "disk": 79, "running": false}
+]

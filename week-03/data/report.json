@@ -1,0 +1,22 @@
+[
+  {
+    "name": "web-1",
+    "ip": "10.0.1.5",
+    "status": "OK"
+  },
+  {
+    "name": "web-2",
+    "ip": "10.0.1.6",
+    "status": "WARNING"
+  },
+  {
+    "name": "db-1",
+    "ip": "10.0.2.10",
+    "status": "CRITICAL"
+  },
+  {
+    "name": "app-1",
+    "ip": "10.0.3.7",
+    "status": "STOPPED"
+  }
+]
