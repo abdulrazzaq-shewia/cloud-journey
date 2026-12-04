@@ -1,0 +1,16 @@
+{
+  "fetched_at": "2026-12-03T20:48:53",
+  "location": "New York",
+  "current": {
+    "time": "2026-12-03T20:45",
+    "interval": 900,
+    "temperature_2m": 8.9,
+    "wind_speed_10m": 9.9
+  },
+  "units": {
+    "time": "iso8601",
+    "interval": "seconds",
+    "temperature_2m": "\u00b0C",
+    "wind_speed_10m": "km/h"
+  }
+}
