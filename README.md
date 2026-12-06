@@ -15,8 +15,8 @@ Become job-ready for **Junior Cloud Engineer / DevOps** roles by building real p
 
 | Phase | Weeks | Focus | Outcome | Status |
 | --- | --- | --- | --- | --- |
-| 1. Foundations | 1–3 | Linux, Networking, Bash & Python, Git | Automation scripts on GitHub, secure AWS account | ⏳ In progress |
-| 2. AWS Solutions Architect | 4–10 | IAM, EC2, VPC, S3, RDS, ELB, Auto Scaling, Lambda | SAA certification + Projects 1 & 2 | ⬜ Not started |
+| 1. Foundations | 1–3 | Linux, Networking, Bash & Python, Git | Automation scripts on GitHub, secure AWS account | ✅ Done |
+| 2. AWS Solutions Architect | 4–10 | IAM, EC2, VPC, S3, RDS, ELB, Auto Scaling, Lambda | SAA certification + Projects 1 & 2 | ⏳ In progress |
 | 3. DevOps Tooling | 11–15 | Docker, Terraform, GitHub Actions (CI/CD) | Projects 3 & 4 (Cloud Resume Challenge) | ⬜ Not started |
 | 4. Kubernetes & Job Search | 16–20 | Kubernetes, Helm, EKS, final project | Project 5 + resume + interviews | ⬜ Not started |
 
