@@ -35,15 +35,17 @@ Become job-ready for **Junior Cloud Engineer / DevOps** roles by building real p
 ```
 cloud-journey/
 ├── README.md
-├── week-01/
-│   ├── notes.md
-│   ├── day-01-cheatsheet.md
-│   └── bandit-notes.md
-├── week-02/
-└── ...
+├── week-01/          Linux: commands, permissions, processes, SSH, Bandit 0-10
+│   └── scripts/      hello.sh, system-report.sh
+├── week-02/          Networking + Bash: subnetting, DNS, HTTP, cron
+│   └── scripts/      disk-monitor.sh, health-report.sh, ping-check.sh
+├── week-03/          Python, Git branches and PRs, APIs, AWS account setup
+│   ├── data/         servers.json, report.json, weather.json
+│   └── scripts/      basics.py, inventory.py, weather_api.py
+└── ...               one folder per week (20 weeks)
 ```
 
-Each `week-XX` folder holds my notes, scripts, and lab work for that week.
+Each `week-XX` folder holds daily notes (`day-NN-*.md`), scripts, and lab work for that week.
 
 ## 🧰 Environment
 
